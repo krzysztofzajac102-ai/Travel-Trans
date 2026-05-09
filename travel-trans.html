@@ -1,0 +1,2051 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Travel-Trans – ekskluzywny wynajem busów osobowych w Poznaniu. Luksusowe przejazdy po Polsce i Europie. Bezpiecznie, punktualnie, komfortowo. Zadzwoń: 660 838 259">
+<meta name="keywords" content="wynajem busów Poznań, bus na wesele, transport grupowy, przewóz osób, Travel-Trans">
+<title>Travel-Trans | Ekskluzywny Wynajem Busów Osobowych – Poznań</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E2C97E;
+    --gold-pale: #F5EDD6;
+    --black: #0D0D0D;
+    --dark: #181818;
+    --charcoal: #2A2A2A;
+    --warm-gray: #8A8278;
+    --off-white: #F8F5F0;
+    --cream: #EDE8DF;
+    --white: #FFFFFF;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Montserrat', sans-serif;
+    --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--off-white);
+    color: var(--charcoal);
+    overflow-x: hidden;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--black); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); }
+
+  /* ── HEADER ── */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    transition: background var(--transition), backdrop-filter var(--transition), box-shadow var(--transition);
+  }
+
+  header.scrolled {
+    background: rgba(13,13,13,0.95);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 1px 0 rgba(201,168,76,0.2);
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+
+  .logo-main {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--white);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .logo-sub {
+    font-family: var(--font-body);
+    font-size: 0.52rem;
+    font-weight: 400;
+    color: var(--gold);
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  nav { display: flex; gap: 36px; align-items: center; }
+
+  nav a {
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    transition: color var(--transition);
+    position: relative;
+  }
+
+  nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -3px; left: 0;
+    width: 0; height: 1px;
+    background: var(--gold);
+    transition: width var(--transition);
+  }
+
+  nav a:hover { color: var(--gold); }
+  nav a:hover::after { width: 100%; }
+
+  .nav-cta {
+    border: 1px solid var(--gold);
+    padding: 8px 22px;
+    color: var(--gold) !important;
+    font-size: 0.65rem !important;
+    letter-spacing: 0.2em;
+    transition: background var(--transition), color var(--transition) !important;
+  }
+
+  .nav-cta::after { display: none; }
+  .nav-cta:hover { background: var(--gold) !important; color: var(--black) !important; }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 8px;
+  }
+
+  .hamburger span {
+    width: 24px; height: 1px;
+    background: var(--white);
+    transition: var(--transition);
+    display: block;
+  }
+
+  /* ── HERO ── */
+  #hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--black);
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 70% 30%, rgba(201,168,76,0.07) 0%, transparent 60%),
+      radial-gradient(ellipse at 20% 80%, rgba(201,168,76,0.05) 0%, transparent 50%),
+      linear-gradient(160deg, #0D0D0D 0%, #1A1612 50%, #0D0D0D 100%);
+  }
+
+  .hero-pattern {
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.6;
+  }
+
+  .hero-line {
+    position: absolute;
+    top: 0; bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, rgba(201,168,76,0.15) 30%, rgba(201,168,76,0.15) 70%, transparent);
+    transform: translateX(-50%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 0 24px;
+    max-width: 860px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.3s forwards;
+  }
+
+  .hero-badge-line {
+    width: 40px; height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-badge-text {
+    font-family: var(--font-body);
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
+    opacity: 0;
+    animation: fadeUp 0.9s 0.5s forwards;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+    font-weight: 400;
+  }
+
+  .hero-subtitle {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.08em;
+    margin-bottom: 28px;
+    font-style: italic;
+    opacity: 0;
+    animation: fadeUp 0.9s 0.65s forwards;
+  }
+
+  .hero-desc {
+    font-size: 0.82rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.08em;
+    line-height: 1.9;
+    max-width: 500px;
+    margin: 0 auto 52px;
+    opacity: 0;
+    animation: fadeUp 0.9s 0.8s forwards;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.9s 1s forwards;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 16px 40px;
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(201,168,76,0.3);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: rgba(255,255,255,0.85);
+    padding: 16px 40px;
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: border-color var(--transition), color var(--transition), transform var(--transition);
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    transform: translateY(-2px);
+  }
+
+  .hero-stats {
+    position: absolute;
+    bottom: 48px;
+    left: 0; right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    z-index: 2;
+    opacity: 0;
+    animation: fadeUp 0.9s 1.2s forwards;
+  }
+
+  .hero-stat {
+    text-align: center;
+  }
+
+  .hero-stat-num {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 0.58rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-top: 6px;
+    display: block;
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 32px;
+    right: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+    opacity: 0;
+    animation: fadeUp 1s 1.5s forwards;
+  }
+
+  .hero-scroll-text {
+    font-size: 0.55rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+
+  .hero-scroll-line {
+    width: 1px;
+    height: 48px;
+    background: linear-gradient(to bottom, rgba(201,168,76,0.6), transparent);
+    animation: scrollLine 2s ease-in-out infinite;
+  }
+
+  @keyframes scrollLine {
+    0%, 100% { transform: scaleY(1); opacity: 1; }
+    50% { transform: scaleY(0.5); opacity: 0.4; }
+  }
+
+  /* ── SECTION COMMONS ── */
+  section { padding: 100px 40px; }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 72px;
+  }
+
+  .section-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .section-tag-line {
+    width: 32px; height: 1px;
+    background: var(--gold);
+  }
+
+  .section-tag-text {
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    color: var(--black);
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--gold);
+    font-weight: 400;
+  }
+
+  .section-divider {
+    width: 60px; height: 1px;
+    background: var(--gold);
+    margin: 24px auto;
+    opacity: 0.5;
+  }
+
+  .section-desc {
+    font-size: 0.82rem;
+    font-weight: 300;
+    color: var(--warm-gray);
+    letter-spacing: 0.06em;
+    line-height: 1.9;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  /* ── ABOUT ── */
+  #about {
+    background: var(--black);
+    color: var(--white);
+    padding: 100px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #about::before {
+    content: 'TRAVEL';
+    position: absolute;
+    font-family: var(--font-display);
+    font-size: 20vw;
+    font-weight: 600;
+    color: rgba(201,168,76,0.03);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    pointer-events: none;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+
+  .about-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+
+  .about-img-frame {
+    position: relative;
+    aspect-ratio: 4/5;
+    background: linear-gradient(135deg, #1A1612, #2A2418);
+    overflow: hidden;
+  }
+
+  .about-img-frame::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(201,168,76,0.12) 0%, transparent 60%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Crect fill='none' stroke='%23C9A84C' stroke-opacity='0.08' stroke-width='1' x='10' y='10' width='calc(100%25 - 20px)' height='calc(100%25 - 20px)'/%3E%3C/svg%3E");
+  }
+
+  .about-img-inner {
+    position: absolute;
+    inset: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .about-icon-large {
+    width: 80px; height: 80px;
+    opacity: 0.15;
+  }
+
+  .about-placeholder-text {
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.4);
+    text-align: center;
+  }
+
+  .about-badge {
+    position: absolute;
+    bottom: -20px; right: -20px;
+    width: 120px; height: 120px;
+    background: var(--gold);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  }
+
+  .about-badge-num {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--black);
+    line-height: 1;
+  }
+
+  .about-badge-label {
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--black);
+    text-align: center;
+    line-height: 1.3;
+    margin-top: 3px;
+  }
+
+  .about-content .section-tag { justify-content: flex-start; }
+  .about-content .section-title { text-align: left; color: var(--white); }
+  .about-content .section-title em { color: var(--gold-light); }
+
+  .about-text {
+    font-size: 0.82rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.05em;
+    line-height: 1.95;
+    margin: 28px 0;
+  }
+
+  .about-highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 36px;
+  }
+
+  .about-hl {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .about-hl-icon {
+    width: 32px; height: 32px;
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--gold);
+    font-size: 14px;
+  }
+
+  .about-hl-text {
+    font-size: 0.72rem;
+    font-weight: 400;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.05em;
+    line-height: 1.6;
+  }
+
+  .about-hl-text strong {
+    display: block;
+    color: var(--gold-light);
+    font-weight: 500;
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  /* ── SERVICES ── */
+  #services {
+    background: var(--off-white);
+    max-width: none;
+  }
+
+  .services-inner { max-width: 1200px; margin: 0 auto; }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: var(--cream);
+  }
+
+  .service-card {
+    background: var(--white);
+    padding: 48px 40px;
+    position: relative;
+    overflow: hidden;
+    transition: background var(--transition), transform var(--transition);
+    cursor: default;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform var(--transition);
+    transform-origin: left;
+  }
+
+  .service-card:hover::before { transform: scaleX(1); }
+
+  .service-card:hover {
+    background: var(--off-white);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+  }
+
+  .service-num {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 300;
+    color: rgba(201,168,76,0.12);
+    line-height: 1;
+    position: absolute;
+    top: 24px; right: 28px;
+    transition: color var(--transition);
+  }
+
+  .service-card:hover .service-num { color: rgba(201,168,76,0.2); }
+
+  .service-icon {
+    width: 44px; height: 44px;
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 28px;
+    transition: background var(--transition), color var(--transition);
+  }
+
+  .service-card:hover .service-icon {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  .service-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--black);
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .service-desc {
+    font-size: 0.77rem;
+    font-weight: 300;
+    color: var(--warm-gray);
+    line-height: 1.85;
+    letter-spacing: 0.04em;
+    margin-bottom: 24px;
+  }
+
+  .service-price {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+  }
+
+  .service-price span {
+    font-size: 0.6rem;
+    font-family: var(--font-body);
+    font-weight: 400;
+    color: var(--warm-gray);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-left: 6px;
+  }
+
+  /* ── WHY US ── */
+  #why {
+    background: var(--cream);
+    padding: 100px 40px;
+  }
+
+  .why-inner { max-width: 1200px; margin: 0 auto; }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 72px;
+  }
+
+  .why-item {
+    text-align: center;
+    padding: 40px 32px;
+    background: var(--white);
+    position: relative;
+    transition: box-shadow var(--transition), transform var(--transition);
+  }
+
+  .why-item:hover {
+    box-shadow: 0 20px 60px rgba(0,0,0,0.07);
+    transform: translateY(-6px);
+  }
+
+  .why-item::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 40px; height: 2px;
+    background: var(--gold);
+  }
+
+  .why-icon {
+    width: 56px; height: 56px;
+    border: 1px solid var(--gold);
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-size: 22px;
+    color: var(--gold);
+    position: relative;
+    transition: background var(--transition);
+  }
+
+  .why-item:hover .why-icon {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  .why-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--black);
+    margin-bottom: 12px;
+    letter-spacing: 0.02em;
+  }
+
+  .why-text {
+    font-size: 0.76rem;
+    font-weight: 300;
+    color: var(--warm-gray);
+    line-height: 1.85;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── GALLERY ── */
+  #gallery {
+    background: var(--black);
+    padding: 100px 40px;
+  }
+
+  .gallery-inner { max-width: 1200px; margin: 0 auto; }
+  .gallery-inner .section-title { color: var(--white); }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 240px 240px;
+    gap: 3px;
+    margin-top: 60px;
+  }
+
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .gallery-item:nth-child(4) {
+    grid-column: span 2;
+  }
+
+  .gallery-placeholder {
+    width: 100%; height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: transform var(--transition);
+    background: linear-gradient(135deg, #1A1612, #2A2418);
+  }
+
+  .gallery-item:hover .gallery-placeholder { transform: scale(1.04); }
+
+  .gallery-placeholder-icon {
+    font-size: 28px;
+    opacity: 0.2;
+    color: var(--gold);
+  }
+
+  .gallery-placeholder-text {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.3);
+  }
+
+  .gallery-item-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(201,168,76,0.15) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity var(--transition);
+    display: flex;
+    align-items: flex-end;
+    padding: 24px;
+  }
+
+  .gallery-item:hover .gallery-item-overlay { opacity: 1; }
+
+  /* ── TESTIMONIALS ── */
+  #testimonials {
+    background: var(--off-white);
+    padding: 100px 40px;
+  }
+
+  .testimonials-inner { max-width: 1200px; margin: 0 auto; }
+
+  .testimonials-rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 60px;
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 1.1rem;
+    letter-spacing: 4px;
+  }
+
+  .rating-num {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--black);
+  }
+
+  .rating-count {
+    font-size: 0.7rem;
+    color: var(--warm-gray);
+    letter-spacing: 0.1em;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: var(--cream);
+  }
+
+  .testimonial-card {
+    background: var(--white);
+    padding: 44px 36px;
+    position: relative;
+    transition: background var(--transition);
+  }
+
+  .testimonial-card:hover { background: var(--off-white); }
+
+  .quote-mark {
+    font-family: var(--font-display);
+    font-size: 5rem;
+    color: rgba(201,168,76,0.15);
+    line-height: 0.8;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .testimonial-text {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: var(--charcoal);
+    line-height: 1.6;
+    font-style: italic;
+    letter-spacing: 0.01em;
+    margin-bottom: 28px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 20px;
+    border-top: 1px solid var(--cream);
+  }
+
+  .author-avatar {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--black);
+    flex-shrink: 0;
+  }
+
+  .author-name {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--black);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: block;
+  }
+
+  .author-detail {
+    font-size: 0.65rem;
+    color: var(--warm-gray);
+    letter-spacing: 0.06em;
+    margin-top: 2px;
+    display: block;
+  }
+
+  .testimonial-stars {
+    position: absolute;
+    top: 28px; right: 28px;
+    color: var(--gold);
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+  }
+
+  /* ── CTA BAND ── */
+  #cta-band {
+    background: linear-gradient(135deg, var(--black) 0%, #1A1612 50%, var(--black) 100%);
+    padding: 80px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #cta-band::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 30% 50%, rgba(201,168,76,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse at 70% 50%, rgba(201,168,76,0.06) 0%, transparent 60%);
+  }
+
+  .cta-band-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cta-band-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .cta-band-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    color: var(--white);
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+
+  .cta-band-title em { font-style: italic; color: var(--gold-light); }
+
+  .cta-band-desc {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.08em;
+    margin-bottom: 44px;
+    line-height: 1.9;
+  }
+
+  .cta-band-phone {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 400;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 16px;
+    text-decoration: none;
+    transition: color var(--transition);
+  }
+
+  .cta-band-phone:hover { color: var(--gold-light); }
+
+  .cta-band-available {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: var(--off-white);
+    padding: 100px 40px;
+  }
+
+  .contact-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .contact-info { }
+
+  .contact-info .section-tag { justify-content: flex-start; }
+  .contact-info .section-title { text-align: left; }
+
+  .contact-details {
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .contact-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .contact-item-icon {
+    width: 44px; height: 44px;
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .contact-item-label {
+    font-size: 0.58rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .contact-item-value {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--charcoal);
+    line-height: 1.6;
+  }
+
+  .contact-item-value a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition);
+    font-size: 1.1rem;
+    font-family: var(--font-display);
+    font-weight: 500;
+  }
+
+  .contact-item-value a:hover { color: var(--gold); }
+
+  .contact-map-side {
+    position: relative;
+  }
+
+  .map-frame {
+    width: 100%;
+    aspect-ratio: 4/3;
+    border: none;
+    display: block;
+    filter: grayscale(20%) contrast(1.05);
+  }
+
+  .map-badge {
+    position: absolute;
+    top: -16px; left: 32px;
+    background: var(--gold);
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .map-badge-text {
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--black);
+  }
+
+  .contact-call-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 32px;
+    background: var(--black);
+    color: var(--white);
+    padding: 20px 40px;
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: background var(--transition), color var(--transition);
+  }
+
+  .contact-call-btn:hover {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  .contact-call-btn .phone-num {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0A0A0A;
+    padding: 60px 40px 32px;
+    border-top: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 32px;
+  }
+
+  .footer-brand-desc {
+    font-size: 0.75rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.4);
+    line-height: 1.85;
+    letter-spacing: 0.05em;
+    margin-top: 20px;
+    max-width: 280px;
+  }
+
+  .footer-heading {
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-size: 0.74rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    letter-spacing: 0.06em;
+    transition: color var(--transition);
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-copy {
+    font-size: 0.65rem;
+    color: rgba(255,255,255,0.25);
+    letter-spacing: 0.1em;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 16px;
+  }
+
+  .footer-social a {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+    font-size: 14px;
+    transition: border-color var(--transition), color var(--transition);
+  }
+
+  .footer-social a:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* ── FLOATING PHONE ── */
+  .floating-phone {
+    position: fixed;
+    bottom: 32px; right: 32px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+  }
+
+  .floating-phone-btn {
+    width: 60px; height: 60px;
+    background: var(--gold);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: var(--black);
+    box-shadow: 0 8px 32px rgba(201,168,76,0.4);
+    transition: transform var(--transition), box-shadow var(--transition);
+    text-decoration: none;
+    animation: pulse 3s ease-in-out infinite;
+  }
+
+  .floating-phone-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 40px rgba(201,168,76,0.6);
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 8px 32px rgba(201,168,76,0.4); }
+    50% { box-shadow: 0 8px 48px rgba(201,168,76,0.7); }
+  }
+
+  /* ── REVEAL ANIMATIONS ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+
+  .reveal-left.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+
+  .reveal-right.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+  .delay-5 { transition-delay: 0.5s; }
+
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── MOBILE MENU ── */
+  .mobile-nav {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(13,13,13,0.97);
+    z-index: 999;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    backdrop-filter: blur(20px);
+  }
+
+  .mobile-nav.open { display: flex; }
+
+  .mobile-nav a {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    transition: color var(--transition);
+  }
+
+  .mobile-nav a:hover { color: var(--gold); }
+
+  .mobile-nav-close {
+    position: absolute;
+    top: 24px; right: 24px;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 28px;
+    cursor: pointer;
+    padding: 8px;
+    opacity: 0.6;
+    transition: opacity var(--transition);
+  }
+
+  .mobile-nav-close:hover { opacity: 1; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .why-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+    .gallery-item:first-child { grid-column: span 1; grid-row: span 1; }
+    .gallery-item:nth-child(4) { grid-column: span 1; }
+    .testimonials-grid { grid-template-columns: 1fr 1fr; }
+    .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+    .about-inner { grid-template-columns: 1fr; gap: 48px; }
+    .about-visual { display: none; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 768px) {
+    section { padding: 72px 24px; }
+    header { padding: 0 24px; }
+    nav { display: none; }
+    .hamburger { display: flex; }
+    .services-grid { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 32px; }
+    .footer-top { grid-template-columns: 1fr; gap: 40px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    #cta-band { padding: 60px 24px; }
+    .about-highlights { grid-template-columns: 1fr; }
+    .floating-phone { bottom: 20px; right: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ MOBILE MENU ══ -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
+  <a href="#about" onclick="closeMobileNav()">O nas</a>
+  <a href="#services" onclick="closeMobileNav()">Usługi</a>
+  <a href="#why" onclick="closeMobileNav()">Dlaczego my</a>
+  <a href="#testimonials" onclick="closeMobileNav()">Opinie</a>
+  <a href="#contact" onclick="closeMobileNav()">Kontakt</a>
+</div>
+
+<!-- ══ FLOATING PHONE ══ -->
+<a href="tel:660838259" class="floating-phone">
+  <span class="floating-phone-btn" title="Zadzwoń do nas">📞</span>
+</a>
+
+<!-- ══ HEADER ══ -->
+<header id="mainHeader">
+  <div class="logo">
+    <span class="logo-main">Travel-Trans</span>
+    <span class="logo-sub">Ekskluzywny Transport Osobowy</span>
+  </div>
+  <nav>
+    <a href="#about">O nas</a>
+    <a href="#services">Usługi</a>
+    <a href="#why">Wyróżniki</a>
+    <a href="#testimonials">Opinie</a>
+    <a href="tel:660838259" class="nav-cta">☎ Zadzwoń</a>
+  </nav>
+  <div class="hamburger" onclick="openMobileNav()">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-line"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-line"></div>
+      <span class="hero-badge-text">Poznań & Europa · Od 7 lat w służbie komfortu</span>
+      <div class="hero-badge-line"></div>
+    </div>
+
+    <h1 class="hero-title">
+      Podróżuj z klasą,<br>
+      <em>dotrzyj na czas</em>
+    </h1>
+
+    <p class="hero-subtitle">Ekskluzywny wynajem busów osobowych</p>
+
+    <p class="hero-desc">
+      Nowoczesna flota, doświadczeni kierowcy i indywidualne podejście do każdego zlecenia.
+      Przewozy krajowe i międzynarodowe — bezpiecznie, punktualnie, z najwyższą kulturą obsługi.
+    </p>
+
+    <div class="hero-cta">
+      <a href="tel:660838259" class="btn-primary">
+        <span>☎</span> Zadzwoń i rezerwuj
+      </a>
+      <a href="#services" class="btn-secondary">
+        <span>→</span> Zobacz ofertę
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-num">4.9</span>
+      <span class="hero-stat-label">Ocena Google</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">106+</span>
+      <span class="hero-stat-label">Opinii klientów</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">24h</span>
+      <span class="hero-stat-label">Dostępność</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">7+</span>
+      <span class="hero-stat-label">Lat doświadczenia</span>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span class="hero-scroll-text">Odkryj więcej</span>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-visual reveal-left">
+      <div class="about-img-frame">
+        <div class="about-img-inner">
+          <div class="about-placeholder-text">Zdjęcie floty<br>Travel-Trans</div>
+          <svg class="about-icon-large" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="25" width="70" height="32" rx="2" fill="none" stroke="#C9A84C" stroke-width="1.5"/>
+            <circle cx="18" cy="57" r="7" fill="none" stroke="#C9A84C" stroke-width="1.5"/>
+            <circle cx="62" cy="57" r="7" fill="none" stroke="#C9A84C" stroke-width="1.5"/>
+            <path d="M5 35h70M25 25l5-10h20l5 10" stroke="#C9A84C" stroke-width="1.5"/>
+            <rect x="12" y="29" width="16" height="10" rx="1" fill="none" stroke="#C9A84C" stroke-width="1"/>
+            <rect x="32" y="29" width="16" height="10" rx="1" fill="none" stroke="#C9A84C" stroke-width="1"/>
+            <rect x="52" y="29" width="14" height="10" rx="1" fill="none" stroke="#C9A84C" stroke-width="1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="about-badge">
+        <span class="about-badge-num">4.9</span>
+        <span class="about-badge-label">Google<br>Reviews</span>
+      </div>
+    </div>
+
+    <div class="about-content reveal-right">
+      <div class="section-tag">
+        <div class="section-tag-line"></div>
+        <span class="section-tag-text">Nasza historia</span>
+      </div>
+      <h2 class="section-title">Komfort podróży<br>na <em>najwyższym poziomie</em></h2>
+
+      <p class="about-text">
+        Travel-Trans to poznańska firma przewozowa z wieloletnią tradycją. Specjalizujemy się w transporcie osobowym po Polsce i Europie — od kameralnych przejazdów prywatnych, przez obsługę wesel i eventów firmowych, aż po regularne kursy międzynarodowe.
+      </p>
+      <p class="about-text" style="margin-top:-12px;">
+        Naszą misją jest zapewnienie każdemu pasażerowi wyjątkowego komfortu i poczucia bezpieczeństwa. Wyspani, punktualni kierowcy, nowoczesna flota i 24-godzinna dostępność to nasze codzienne standardy — nie wyjątki.
+      </p>
+
+      <div class="about-highlights">
+        <div class="about-hl">
+          <div class="about-hl-icon">🚌</div>
+          <div class="about-hl-text">
+            <strong>Nowoczesna flota</strong>
+            Nowe, zadbane busy z dużą ilością miejsca i klimatyzacją
+          </div>
+        </div>
+        <div class="about-hl">
+          <div class="about-hl-icon">🛡</div>
+          <div class="about-hl-text">
+            <strong>Bezpieczeństwo</strong>
+            Przygotowani i wypoczęci kierowcy na każdej trasie
+          </div>
+        </div>
+        <div class="about-hl">
+          <div class="about-hl-icon">📍</div>
+          <div class="about-hl-text">
+            <strong>Elastyczność</strong>
+            Dogramy każdy szczegół — godzinę, miejsce odbioru, trasę
+          </div>
+        </div>
+        <div class="about-hl">
+          <div class="about-hl-icon">🏆</div>
+          <div class="about-hl-text">
+            <strong>Ocena 4,9 / 5</strong>
+            Ponad 106 opinii zadowolonych klientów w Google
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="services-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">
+        <div class="section-tag-line"></div>
+        <span class="section-tag-text">Oferta usług</span>
+        <div class="section-tag-line"></div>
+      </div>
+      <h2 class="section-title">Każda podróż<br>zasługuje na <em>klasę</em></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Kompleksowa obsługa transportowa dopasowana do każdej potrzeby — od przejazdu prywatnego po logistykę dużych grup.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal delay-1">
+        <span class="service-num">01</span>
+        <div class="service-icon">✈</div>
+        <h3 class="service-title">Transfer<br>na lotnisko</h3>
+        <p class="service-desc">Punktualny odbiór spod domu lub hotelu. Monitorowanie lotów i elastyczność przy opóźnieniach — bez nerwów, bez komplikacji.</p>
+        <div class="service-price">od 200 zł<span>za kurs</span></div>
+      </div>
+
+      <div class="service-card reveal delay-2">
+        <span class="service-num">02</span>
+        <div class="service-icon">💍</div>
+        <h3 class="service-title">Transport<br>na wesele</h3>
+        <p class="service-desc">Elegancki przewóz gości weselnych. Dogramy godziny odbioru z dowolnego miejsca — cały wieczór w komforcie i dobrej atmosferze.</p>
+        <div class="service-price">od 600 zł<span>za event</span></div>
+      </div>
+
+      <div class="service-card reveal delay-3">
+        <span class="service-num">03</span>
+        <div class="service-icon">🌍</div>
+        <h3 class="service-title">Przejazdy<br>międzynarodowe</h3>
+        <p class="service-desc">Regularne trasy: Polska–Niemcy, Polska–Holandia, Polska–Belgia i więcej. Bezpiecznie i szybko z doświadczonymi kierowcami.</p>
+        <div class="service-price">od 180 zł<span>za osobę</span></div>
+      </div>
+
+      <div class="service-card reveal delay-1">
+        <span class="service-num">04</span>
+        <div class="service-icon">🏢</div>
+        <h3 class="service-title">Transport<br>firmowy</h3>
+        <p class="service-desc">Wyjazdy integracyjne, konferencje, spotkania biznesowe. Profesjonalna obsługa grup pracowniczych i delegacji.</p>
+        <div class="service-price">wycena<span>indywidualna</span></div>
+      </div>
+
+      <div class="service-card reveal delay-2">
+        <span class="service-num">05</span>
+        <div class="service-icon">📦</div>
+        <h3 class="service-title">Transport<br>przesyłek</h3>
+        <p class="service-desc">Przewóz paczek i niestandardowych ładunków po Polsce i Europie. Bezpieczne dostarczenie bez zbędnych opłat za wymiary.</p>
+        <div class="service-price">wycena<span>indywidualna</span></div>
+      </div>
+
+      <div class="service-card reveal delay-3">
+        <span class="service-num">06</span>
+        <div class="service-icon">🗺</div>
+        <h3 class="service-title">Wycieczki<br>i zwiedzanie</h3>
+        <p class="service-desc">Jednodniowe lub wielodniowe wyjazdy grupowe po Polsce i Europie. Komfortowy bus, elastyczna trasa, zero stresu.</p>
+        <div class="service-price">od 800 zł<span>za dzień</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══ -->
+<section id="why">
+  <div class="why-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">
+        <div class="section-tag-line"></div>
+        <span class="section-tag-text">Nasze wyróżniki</span>
+        <div class="section-tag-line"></div>
+      </div>
+      <h2 class="section-title">Dlaczego klienci<br>wybierają <em>Travel-Trans</em></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item reveal delay-1">
+        <div class="why-icon">⏱</div>
+        <h3 class="why-title">Gwarancja punktualności</h3>
+        <p class="why-text">Zawsze na czas — niezależnie od godziny, trasy czy warunków. Punktualność to dla nas kwestia honoru, nie szczęścia.</p>
+      </div>
+
+      <div class="why-item reveal delay-2">
+        <div class="why-icon">🚐</div>
+        <h3 class="why-title">Nowoczesna flota</h3>
+        <p class="why-text">Czyste, zadbane i nowe busy z klimatyzacją, dużą przestrzenią bagażową i wygodnymi siedzeniami. Komfort od pierwszego do ostatniego kilometra.</p>
+      </div>
+
+      <div class="why-item reveal delay-3">
+        <div class="why-icon">🤝</div>
+        <h3 class="why-title">Indywidualne podejście</h3>
+        <p class="why-text">Każde zlecenie traktujemy priorytetowo. Dostosowujemy trasę, godziny i warunki do Twoich potrzeb — bez kompromisów.</p>
+      </div>
+
+      <div class="why-item reveal delay-1">
+        <div class="why-icon">📞</div>
+        <h3 class="why-title">Dostępność 24/7</h3>
+        <p class="why-text">Działamy całą dobę, każdego dnia tygodnia. Zadzwoń o dowolnej porze — zawsze odbierzemy i pomożemy zorganizować przejazd.</p>
+      </div>
+
+      <div class="why-item reveal delay-2">
+        <div class="why-icon">💰</div>
+        <h3 class="why-title">Uczciwe ceny</h3>
+        <p class="why-text">Transparentny cennik bez ukrytych opłat. Wysoka jakość usług w rozsądnej cenie — dlatego klienci wracają do nas po więcej.</p>
+      </div>
+
+      <div class="why-item reveal delay-3">
+        <div class="why-icon">⭐</div>
+        <h3 class="why-title">Zaufanie 106+ klientów</h3>
+        <p class="why-text">Ocena 4,9/5 w Google to efekt 7 lat sumiennej pracy. Każda opinia to motywacja, by być jeszcze lepszymi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ══ -->
+<section id="gallery">
+  <div class="gallery-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">
+        <div class="section-tag-line"></div>
+        <span class="section-tag-text" style="color:var(--gold)">Galeria</span>
+        <div class="section-tag-line"></div>
+      </div>
+      <h2 class="section-title" style="color:var(--white)">Nasze busy<br>mówią <em>same za siebie</em></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal delay-1">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1e1a14,#2d2518);">
+          <span class="gallery-placeholder-icon">🚐</span>
+          <span class="gallery-placeholder-text">Wnętrze busa</span>
+        </div>
+        <div class="gallery-item-overlay"></div>
+      </div>
+      <div class="gallery-item reveal delay-2">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#141a1e,#182530);">
+          <span class="gallery-placeholder-icon">🌃</span>
+          <span class="gallery-placeholder-text">Trasa nocna</span>
+        </div>
+        <div class="gallery-item-overlay"></div>
+      </div>
+      <div class="gallery-item reveal delay-3">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a1a14,#25250f);">
+          <span class="gallery-placeholder-icon">✈</span>
+          <span class="gallery-placeholder-text">Transfer lotnisko</span>
+        </div>
+        <div class="gallery-item-overlay"></div>
+      </div>
+      <div class="gallery-item reveal delay-2">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a1418,#2a1e24);">
+          <span class="gallery-placeholder-icon">💍</span>
+          <span class="gallery-placeholder-text">Wesele — obsługa gości</span>
+        </div>
+        <div class="gallery-item-overlay"></div>
+      </div>
+      <div class="gallery-item reveal delay-3">
+        <div class="gallery-placeholder" style="background:linear-gradient(135deg,#141e1a,#182a22);">
+          <span class="gallery-placeholder-icon">🛣</span>
+          <span class="gallery-placeholder-text">Trasa europejska</span>
+        </div>
+        <div class="gallery-item-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section id="testimonials">
+  <div class="testimonials-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">
+        <div class="section-tag-line"></div>
+        <span class="section-tag-text">Opinie klientów</span>
+        <div class="section-tag-line"></div>
+      </div>
+      <h2 class="section-title">Co mówią o nas<br><em>pasażerowie</em></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="testimonials-rating reveal">
+      <span class="stars">★★★★★</span>
+      <span class="rating-num">4,9</span>
+      <span class="rating-count">/ 5 · 106 opinii Google</span>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal delay-1">
+        <span class="testimonial-stars">★★★★★</span>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Bus nowy, czysty, dużo miejsca. Bez problemu dogadaliśmy się co do godziny odbioru z wesela. Atmosfera wesoła do samego końca. Na pewno nie raz jeszcze skorzystamy.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <span class="author-name">Sandra Kaczmarek</span>
+            <span class="author-detail">Transport weselny · Poznań</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-2">
+        <span class="testimonial-stars">★★★★★</span>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Nasz lot był opóźniony o 3 godziny, a lotnisko docelowe zmienione — kierowca poczekał bez żadnego problemu i dowiózł nas bezpiecznie. Naprawdę profesjonalizm na najwyższym poziomie.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">P</div>
+          <div>
+            <span class="author-name">Patrycja Kowalska</span>
+            <span class="author-detail">Transfer lotniskowy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-3">
+        <span class="testimonial-stars">★★★★★</span>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Szybko, sprawnie, tanio i bezpiecznie. Trasa Polska–Holandia bez żadnych problemów. Kierowca punktualny, niekłopotliwy. Samochód wygodny. Z całym przekonaniem polecam.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">D</div>
+          <div>
+            <span class="author-name">Damian</span>
+            <span class="author-detail">Polska–Holandia</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-1">
+        <span class="testimonial-stars">★★★★★</span>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Profesjonalna obsługa, dobry kontakt z kierowcą, wszystko na czas. Nawet z naszymi kotami nie było żadnego problemu! Dzięki Travel-Trans nawet długa droga może być przyjemna.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">K</div>
+          <div>
+            <span class="author-name">Karolina Hoppe</span>
+            <span class="author-detail">Przewóz krajowy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-2">
+        <span class="testimonial-stars">★★★★★</span>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Wynajęliśmy transport na firmowego grilla. Bardzo profesjonalne podejście, samochody nowiutkie, pierwsza klasa, sprawna obsługa. Bardzo polecam i na pewno wrócimy!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div>
+            <span class="author-name">Aneta Kłoda</span>
+            <span class="author-detail">Event firmowy · Poznań</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-3">
+        <span class="testimonial-stars">★★★★★</span>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Busy naprawdę czyste, wysprzątane, pachnące. Przejazd Toruń–Niemcy na najwyższym poziomie. Kierowca daje napoje, żeby nie zaschło w gardle. Szybko i bezpiecznie — polecam!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">J</div>
+          <div>
+            <span class="author-name">Jagoda Balcer</span>
+            <span class="author-detail">Toruń–Niemcy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ══ -->
+<section id="cta-band">
+  <div class="cta-band-inner">
+    <div class="cta-band-tag">
+      <div class="section-tag-line"></div>
+      <span class="section-tag-text">Gotowy na podróż?</span>
+      <div class="section-tag-line"></div>
+    </div>
+    <h2 class="cta-band-title">Zarezerwuj swój<br><em>komfortowy przejazd</em></h2>
+    <p class="cta-band-desc">
+      Jeden telefon wystarczy — dogramy wszystko w kilkanaście minut.<br>
+      Działamy 24 godziny na dobę, 7 dni w tygodniu.
+    </p>
+    <a href="tel:660838259" class="cta-band-phone">660 838 259</a>
+    <p class="cta-band-available">Dostępni całą dobę · Odpowiedź w kilka minut</p>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal-left">
+      <div class="section-tag">
+        <div class="section-tag-line"></div>
+        <span class="section-tag-text">Kontakt</span>
+      </div>
+      <h2 class="section-title">Porozmawiajmy<br>o <em>Twojej trasie</em></h2>
+      <div class="section-divider" style="margin-left:0;"></div>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <span class="contact-item-label">Telefon</span>
+            <div class="contact-item-value">
+              <a href="tel:660838259">660 838 259</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <span class="contact-item-label">Adres</span>
+            <div class="contact-item-value">Wronczyńska 22<br>60-102 Poznań</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">🕐</div>
+          <div>
+            <span class="contact-item-label">Godziny pracy</span>
+            <div class="contact-item-value">Czynne całą dobę, 7 dni w tygodniu</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">⭐</div>
+          <div>
+            <span class="contact-item-label">Ocena Google</span>
+            <div class="contact-item-value">4,9 / 5 · 106+ opinii</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="tel:660838259" class="contact-call-btn" style="margin-top:40px;">
+        <span>Zadzwoń teraz</span>
+        <span class="phone-num">660 838 259</span>
+      </a>
+    </div>
+
+    <div class="contact-map-side reveal-right">
+      <div class="map-badge">
+        <span>📍</span>
+        <span class="map-badge-text">Travel-Trans · Poznań</span>
+      </div>
+      <iframe
+        class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2433.9!2d16.9!3d52.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47045b3a1b8a5555%3A0x0!2sWronczy%C5%84ska%2022%2C%2060-102%20Pozna%C5%84!5e0!3m2!1spl!2spl!4v1"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Mapa lokalizacji Travel-Trans w Poznaniu"
+      ></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="logo">
+          <span class="logo-main" style="font-size:1.4rem;">Travel-Trans</span>
+          <span class="logo-sub">Ekskluzywny Transport Osobowy</span>
+        </div>
+        <p class="footer-brand-desc">
+          Firma przyjazna dla wszystkich klientów — cenimy różnorodność i z szacunkiem odnosimy się do każdego pasażera. Poznań i cała Europa w zasięgu jednego telefonu.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Nawigacja</h4>
+        <ul class="footer-links">
+          <li><a href="#about">O nas</a></li>
+          <li><a href="#services">Usługi</a></li>
+          <li><a href="#why">Dlaczego my</a></li>
+          <li><a href="#gallery">Galeria</a></li>
+          <li><a href="#testimonials">Opinie</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Kontakt</h4>
+        <ul class="footer-links">
+          <li><a href="tel:660838259">☎ 660 838 259</a></li>
+          <li><a href="#">📍 Wronczyńska 22, Poznań</a></li>
+          <li><a href="#">Czynne całą dobę</a></li>
+          <li><a href="#" style="margin-top:16px;display:block;color:var(--gold) !important;">Polityka prywatności</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Travel-Trans. Wszelkie prawa zastrzeżone. · Poznań, Polska</p>
+      <div class="footer-social">
+        <a href="#" title="Facebook" aria-label="Facebook">f</a>
+        <a href="#" title="Instagram" aria-label="Instagram">ig</a>
+        <a href="tel:660838259" title="Zadzwoń" aria-label="Zadzwoń">☎</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── Sticky header
+  const header = document.getElementById('mainHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // ── Mobile nav
+  function openMobileNav() {
+    document.getElementById('mobileNav').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobileNav() {
+    document.getElementById('mobileNav').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // ── Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  reveals.forEach(el => observer.observe(el));
+
+  // ── Smooth active nav highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('nav a:not(.nav-cta)');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(link => {
+      link.style.color = link.getAttribute('href') === '#' + current
+        ? 'var(--gold)' : '';
+    });
+  });
+</script>
+</body>
+</html>
